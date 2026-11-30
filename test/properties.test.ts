@@ -23,8 +23,7 @@ function bbanFor(code: string): fc.Arbitrary<string> {
       unit: fc.constantFrom(...Array.from(CLASSES[kind as keyof typeof CLASSES])),
       minLength: Number(n),
       maxLength: Number(n)
-    })
-  );
+    }));
   return fc.tuple(...fields).map(parts => parts.join(''));
 }
 
