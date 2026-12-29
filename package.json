@@ -48,7 +48,7 @@
     "@stylistic/eslint-plugin": "^6.1.2",
     "@types/node": "^26.6.12",
     "eslint": "^10.17.0",
-    "fast-check": "^4.11.1",
+    "fast-check": "^5.0.1",
     "globals": "^17.15.1",
     "lefthook": "^2.3.3",
     "markdownlint-cli2": "^0.25.0",
